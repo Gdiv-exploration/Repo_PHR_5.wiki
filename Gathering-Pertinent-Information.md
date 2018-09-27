@@ -7,8 +7,8 @@
 
 |Questions such as|This question helps the designer to|
 |-----------------|-----------------------------------|
-|1.Do you need electrical/ fuel based machine?|Establish client's observes|
-|2. Do you want the machine to update the available medicines| 
+|1.Do you need electrical/ fuel based machine?|
+|2. Do you want the machine to update the available medicines|Establish client's observes|
 |3.  How much can it cost?|
 |4.  Till what time the machine should work?|Identify constraints|
 |5.  What space you want to provide for the machine?|
