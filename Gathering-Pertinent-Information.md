@@ -9,3 +9,12 @@
 2.The Rowa Vmax, Automated Pharmacy robot, available in Austalia and New Zealand Dose innovations. Automation allows to “Free time. Engage with customers. Enhance your business.” Dispences the medicines automatically and keeps the fed medicines in the proper place assigned.[2]
 
 ![](https://user-images.githubusercontent.com/42677059/46160607-cc1feb80-c2a0-11e8-8767-4161f5c9bcdb.PNG)
+
+Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
+
+### OBSERVATIONS
+1.	In India because of economy and market there is no scope for such robots.So it is not used in India.
+2.	Australia, New-Zealand, Ireland are using these machines as it helps in pharmacy people, their customers and saves their time.
+3.	In foreign Countries robots are available in market and online stores and they need to be installed in the pharmacy
+
+### Table 1 Information Collected By Various Sources
