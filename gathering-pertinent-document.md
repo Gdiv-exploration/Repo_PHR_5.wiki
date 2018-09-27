@@ -1,8 +1,8 @@
-                                         ## Cost Estimation.
+## Cost Estimation.
 
-The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation method.
+The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation met.
 
-                                 **LIST OF COMPONENTS AND SUB COMPONENTS:**
+## LIST OF COMPONENTS AND SUB COMPONENTS:
 1.	Bearings
 2.	Gear Motor
 3.	Hardware
