@@ -5,3 +5,5 @@
 ![](https://user-images.githubusercontent.com/42677059/46160128-96c6ce00-c29f-11e8-9e07-8a0bc58f6980.PNG)
  
  Fig 1. Pharmacy Automated Dispensing Cabinet CONSIS.E Robot[1]
+
+2.The Rowa Vmax, Automated Pharmacy robot, available in Austalia and New Zealand Dose innovations. Automation allows to “Free time. Engage with customers. Enhance your business.” Dispences the medicines automatically and keeps the fed medicines in the proper place assigned.[2]
