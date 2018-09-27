@@ -1,14 +1,20 @@
-[1] Designers: a. Sakshi S Shanbhag
+[1] Designers: 
 
-               b. Vinod Patil
+a. Sakshi S Shanbhag
+               
+b. Vinod Patil
 
-               c. Praveen Sanal
+c. Praveen Sanal
 
-               d. Prashant Bajantri
+d. Prashant Bajantri
 
-[2] Clients: Gurudatt Pharmaceutical Company
+[2] Clients:
 
-[3] Users :Pharmacist
+Gurudatt Pharmaceutical Company
+
+[3] Users :
+
+Pharmacist
 
 ![](C:\Users\Sakshi\Pictures\Screenshots)
 
