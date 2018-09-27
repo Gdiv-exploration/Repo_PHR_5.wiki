@@ -18,3 +18,5 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 3.	In foreign Countries robots are available in market and online stores and they need to be installed in the pharmacy
 
 ### Table 1 Information Collected By Various Sources
+
+![](https://user-images.githubusercontent.com/42677059/46161674-caa3f280-c2a3-11e8-8cc0-659d320b07b2.PNG)
