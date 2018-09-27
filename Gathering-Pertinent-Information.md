@@ -20,3 +20,7 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 ### Table 1 Information Collected By Various Sources
 
 ![](https://user-images.githubusercontent.com/42677059/46161674-caa3f280-c2a3-11e8-8cc0-659d320b07b2.PNG)
+
+### Cost Estimation.
+
+The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation method.
