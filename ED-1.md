@@ -1,4 +1,4 @@
-[1] Designers: 
+### [1] Designers: 
 
     a. Sakshi S Shanbhag
                
@@ -8,16 +8,15 @@
 
     d. Prashant Bajantri
 
-[2] Clients:
+### [2] Clients:
 
     Gurudatt Pharmaceutical Company
 
-[3] Users :
+### [3] Users :
 
     Pharmacist
 
-![](C:\Users\Sakshi\Pictures\Screenshots)
-
+![](![](C:\Users\Sakshi\Pictures\Screenshots))
 
 
 
