@@ -1,8 +1,8 @@
-## Cost Estimation.
+### Cost Estimation.
 
-The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation met.
+The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation machines.
 
-## LIST OF COMPONENTS AND SUB COMPONENTS:
+### LIST OF COMPONENTS AND SUB COMPONENTS:
 1.	Bearings
 2.	Gear Motor
 3.	Hardware
@@ -15,7 +15,7 @@ The Cost of the above mentioned products is not available in any local sites, jo
 10.	Encoders and Accessories
 11.	BatteriesREFERENCES:
 
-## WEBPAGES:
+### WEBPAGES:
 
 [1]	https://youtu.be/MobGmJ-Wx0m
 
@@ -49,7 +49,7 @@ The Cost of the above mentioned products is not available in any local sites, jo
 
 [16]	https://www.scriptpro.com/Products/Robotic-Prescription-Dispensing-Systems/
 
-## PATENTS:
+### PATENTS:
 1.	ES1115755U. It helps in dispensing and replacement of certain products, different media and systems are used such as drugs in pharmacies, being the most used at the level of automation, conventional automatic robots, acting upon receiving the information from the pharmacist, by selecting product, withdrawing and loading on a lift, to download a reception area from which the pharmaceutical product itself takes and delivers it to the customer.
 2.	CN101786270A. The invention relates to a multi-dimensional intelligent medicine-arranging robot system, belonging to pharmacy automation and artificial intelligence and mainly solving the problems of low efficiency, artificial errors, unpublished information, and the like of manual medicine arrangement in a pharmacy. The multi-dimensional intelligent medicine-arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e. a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, a client arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e, a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, wherein medicine information is input by bar code scanning and orderly stored in the medicine box matrix system.
 
