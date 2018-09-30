@@ -21,3 +21,24 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 
 ![](https://user-images.githubusercontent.com/42677059/46161674-caa3f280-c2a3-11e8-8cc0-659d320b07b2.PNG)
 
+### Cost Estimation.
+
+The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation machines.
+
+### LIST OF COMPONENTS AND SUB COMPONENTS:
+1.	Bearings
+2.	Gear Motor
+3.	Hardware
+4.	Wheels and Tracks
+5.	Threads and Tracks
+6.	Sensors
+7.	Connectors and Cables
+8.	Voltage Regulators
+9.	Control Systems
+10.	Encoders and Accessories
+11.	BatteriesREFERENCES:
+
+
+
+
+
