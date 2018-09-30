@@ -8,7 +8,7 @@ Sakshi Shanbhag,
  Vinod Patil,
 
                
- Prashant,Bhajantri
+ Prashant Bhajantri
 
 ## 2. Clients: 
 Gurudatt Pharmaceutical Company
