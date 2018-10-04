@@ -13,6 +13,11 @@
 
 ![](https://user-images.githubusercontent.com/42869935/46477301-3d7b0500-c79f-11e8-884b-11d00ba1051a.png)
 
+## Task 2.5 write the glass box representation of the above system
+
+
+![](https://user-images.githubusercontent.com/42869935/46480321-d745b080-c7a5-11e8-9929-2f5c45cecd91.png)
+
 ## Morphological chart by exploring the other alternatives means of achieving the subfunctions
 
 |Function|Mean 1|Mean 2|Mean 3|
