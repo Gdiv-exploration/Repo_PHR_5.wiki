@@ -10,3 +10,6 @@
 |1.Difussed medicines|1.Systematically arranged medicines|
 |2.Battery|2.Moves on its own|
 |3.Batch Code|3.Display bill|
+
+## Morphological chart by exploring the other alternatives means of achieving the subfunctions
+
