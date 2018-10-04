@@ -29,3 +29,6 @@
 |Moving of device|By wheels|By pulley|By track|
 |Display bill and cost|Display bill on screen|Print bill|Generate voice message|
 
+## Conceptual models
+
+
