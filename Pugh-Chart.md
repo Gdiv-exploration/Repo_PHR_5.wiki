@@ -1,4 +1,4 @@
-## Phase 2: Conceptual Design.
+# Phase 2: Conceptual Design.
 Design a device for a pharmacist which will fetch the medicines and help them save their time and minimize their work. Design four solutions to the problem. Below are the concepts developed.
 
 
@@ -6,36 +6,17 @@ Design a device for a pharmacist which will fetch the medicines and help them sa
 
 
 
+## Below are the identified and prioritised objectives
 
+1. Safety
 
+2. Ease of use
 
+3. Portability
 
+4. Use of standard parts
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Below are the identified and prioritised objectives
-
-1.Safety
-
-2.Ease of use
-
-3.Portability
-
-4.Use of standard parts
-
-5.Cost
+5. Cost
 
 ## Assign Weightage for the stated Objectives
 |Objectives|Weightage|
