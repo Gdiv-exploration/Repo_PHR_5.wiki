@@ -30,6 +30,11 @@
 |Display bill and cost|Display bill on screen|Print bill|Generate voice message|
 
 ## Conceptual models
+
+### Concept 3
+
+![whatsapp image 2018-10-04 at 2 26 39 pm](https://user-images.githubusercontent.com/42677059/46493456-0869c380-c82e-11e8-963b-16c0d554bcd4.jpeg)
+
 ### Concept 4
 
 ![whatsapp image 2018-10-04 at 8 52 48 pm](https://user-images.githubusercontent.com/42677059/46493270-84174080-c82d-11e8-8823-059c7a4d98b7.jpeg)
