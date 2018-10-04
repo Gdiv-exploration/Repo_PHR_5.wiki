@@ -13,7 +13,7 @@
 
 ![](https://user-images.githubusercontent.com/42869935/46477301-3d7b0500-c79f-11e8-884b-11d00ba1051a.png)
 
-## glass box representation of the above system
+## Glass box representation of the above system
 
 
 ![](https://user-images.githubusercontent.com/42869935/46480321-d745b080-c7a5-11e8-9929-2f5c45cecd91.png)
