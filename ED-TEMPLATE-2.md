@@ -17,4 +17,6 @@
 
 |Function|Mean 1|Mean 2|Mean 3|
 |--------|------|------|------|
+|Medicines identification|Sensor|Voice command|Barcode scanner|
+|Pick the medicines|Conveyor belt|Spring system|Sticking materials|
 
