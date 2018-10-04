@@ -11,6 +11,6 @@
 |2.Battery|2.Moves on its own|
 |3.Batch Code|3.Display bill|
 
-## Morphological chart by exploring the other alternatives means of achieving the subfunctions
-
 ![](https://user-images.githubusercontent.com/42869935/46477301-3d7b0500-c79f-11e8-884b-11d00ba1051a.png)
+
+## Morphological chart by exploring the other alternatives means of achieving the subfunctions
