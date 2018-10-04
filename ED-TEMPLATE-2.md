@@ -13,3 +13,4 @@
 
 ## Morphological chart by exploring the other alternatives means of achieving the subfunctions
 
+![](https://user-images.githubusercontent.com/42869935/46477301-3d7b0500-c79f-11e8-884b-11d00ba1051a.png)
