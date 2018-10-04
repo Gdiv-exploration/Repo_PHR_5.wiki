@@ -31,6 +31,11 @@
 
 ## Conceptual models
 
+### Concept 2
+
+![whatsapp image 2018-10-04 at 11 38 17 pm 1](https://user-images.githubusercontent.com/42677059/46493817-f0df0a80-c82e-11e8-8f6d-3135663f1e0f.jpeg)
+
+
 ### Concept 3
 
 ![whatsapp image 2018-10-04 at 2 26 39 pm](https://user-images.githubusercontent.com/42677059/46493456-0869c380-c82e-11e8-963b-16c0d554bcd4.jpeg)
