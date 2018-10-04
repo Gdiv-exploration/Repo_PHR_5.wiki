@@ -11,6 +11,7 @@
 |2.Battery|2.Moves on its own|
 |3.Batch Code|3.Display bill|
 
+
 ## Black box diagram
 
 ![](https://user-images.githubusercontent.com/42869935/46477301-3d7b0500-c79f-11e8-884b-11d00ba1051a.png)
@@ -30,6 +31,10 @@
 |Display bill and cost|Display bill on screen|Print bill|Generate voice message|
 
 ## Conceptual models
+
+### Concept 1
+
+
 
 ### Concept 2
 
