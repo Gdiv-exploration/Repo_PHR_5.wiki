@@ -19,4 +19,6 @@
 |--------|------|------|------|
 |Medicines identification|Sensor|Voice command|Barcode scanner|
 |Pick the medicines|Conveyor belt|Spring system|Sticking materials|
+|Moving of device|By wheels|By pulley|By track|
+|Display bill and cost|Display bill on screen|Print bill|Generate voice message|
 
