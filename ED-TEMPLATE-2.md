@@ -14,6 +14,12 @@ medicines. The device should be movable enough to fetch the medicines and displa
 
 ![](https://user-images.githubusercontent.com/42869935/46476946-40292a80-c79e-11e8-952f-3174e6e43a6c.png)
 
+|USECASE 1|SUBFUNCTIONS LIST|
+|---------|-----------------|
+|Medicine Identification| device should sense the batch codes of medicines|
+|Pick the medicine
+
+
 
 ## List of inputs and outputs of the system
 
