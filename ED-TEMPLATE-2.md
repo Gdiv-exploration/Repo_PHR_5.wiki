@@ -1,4 +1,6 @@
 **Task 2.1: For a chosen need statement, write the problem definition**
+|Design a device for a pharmacist which should be safe, portable, affordable and user-friendly such that it should not affect the contents of the medicines by its radiation. The cost must lie between Rs.4000 to Rs.5000 and its weight should not exceed 6 kg and should fit in 5x3 sq. ft. It should be able to identify the batch no. of medicines, pick the medicines. The device should be movable enough to fetch the medicines and display the bill and cost.|
+|---|
 
 
 
