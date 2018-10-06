@@ -14,9 +14,9 @@ medicines. The device should be movable enough to fetch the medicines and displa
 |USECASE 1|SUBFUNCTIONS LIST|
 |---------|-----------------|
 |Medicine Identification| device should sense the batch codes of medicines|
-|Pick the medicine
-
-
+|Pick the medicine| The device must be movable enough to pick the medicines|
+|Moving of device| The device should be movable to all the places inside the pharmaceutical shop to pick the medicine|
+|Display bill| Display the bill and cost through a display screen|
 
 ## List of inputs and outputs of the system
 
