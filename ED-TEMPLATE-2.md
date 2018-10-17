@@ -49,6 +49,7 @@ medicines. The device should be movable enough to fetch the medicines and displa
 
 ### Concept 1
 
+![whatsapp image 2018-10-17 at 3 56 51 pm](https://user-images.githubusercontent.com/42677059/47080688-4b606980-d226-11e8-89f0-5ccc77ff1760.jpeg)
 
 
 ### Concept 2
