@@ -1,9 +1,5 @@
 # Phase 2: Conceptual Design.
-Design a device for a pharmacist which will fetch the medicines and help them save their time and minimize their work. Design four solutions to the problem. Below are the concepts developed.
-
-
-
-
+Design a device for a pharmacist which will fetch the medicines and help them save their time and minimize their work.
 
 
 ## Below are the identified and prioritised objectives
