@@ -102,7 +102,7 @@ Design a machine for a medical user which should be safe and highly efficient  f
 
 ### Problem definition version1.2
 
-Design a machine for a medical user such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 15 kg and should fit in 5×3 sq. ft
+Design a machine for a medical user which should be safe such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 15 kg and should fit in 5×3 sq. ft
 |---|
 
 
@@ -116,5 +116,5 @@ Design a machine for a medical user such that its cost lies between Rs.20000 –
 
  ### Problem definition version1.3
 
-Design a machine having a good sensing technology  such that it is able to identify the batch no. of the medicines, fetch the medicines, separate the different medicines and Display the bill and cost.
+Design a machine for a medical user  having a good sensing technology  such that it is able to identify the batch no. of the medicines, fetch the medicines, separate the different medicines and Display the bill and cost.
 |---|
