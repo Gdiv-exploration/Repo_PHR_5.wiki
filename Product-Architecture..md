@@ -8,3 +8,6 @@
 
 ## Step 2: Clustering of associated functions and sub functions into module chunks.
 
+
+![](![product architecture pg2](https://user-images.githubusercontent.com/42742409/47150461-4b2e9f80-d2f4-11e8-8473-ef1613466910.PNG))
+
