@@ -102,7 +102,7 @@ Design a machine for a medical user which should be safe and highly efficient  f
 
 ### Problem definition version1.2
 
-Design a machine for a medical user such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 10kg and should fit in 4×3 sq. ft
+Design a machine for a medical user such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 15 kg and should fit in 5×3 sq. ft
 |---|
 
 
