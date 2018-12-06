@@ -1,10 +1,6 @@
 ## Task 2.1: For a chosen need statement, write the problem definition.
 
-Design a device for a pharmacist which should be safe, portable, affordable and user-friendly such that it should not
-affect the contents of the medicines by its radiation. The cost must lie between Rs.4000 to Rs.5000 and its weight should
-not exceed 6 kg and should fit in 5x3 sq. ft. It should be able to identify the batch no. of medicines, pick the 
-medicines. The device should be movable enough to fetch the medicines and display the bill and cost.
-
+Design a device for a medical user such that it should be safe and highly efficient for the user and it should be affordable to all medical shops and user friendly,should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg and which should fetch the medicines from the rack to the billing section and should be controllable by an mobile app.
 
 
 ## Use case diagram 
@@ -13,18 +9,16 @@ medicines. The device should be movable enough to fetch the medicines and displa
 
 |USECASE 1|SUBFUNCTIONS LIST|
 |---------|-----------------|
-|Medicine Identification| device should sense the batch codes of medicines|
 |Pick the medicine| The device must be movable enough to pick the medicines|
 |Moving of device| The device should be movable to all the places inside the pharmaceutical shop to pick the medicine|
-|Display bill| Display the bill and cost through a display screen|
+
 
 ## List of inputs and outputs of the system
 
 |Input|Output|
 |-----|------|
-|1.Difussed medicines|1.Systematically arranged medicines|
-|2.Battery|2.Moves on its own|
-|3.Batch Code|3.Display bill|
+|1.Battery|1.Moves on its own|
+|2.Batch Code|2.Display bill|
 
 
 ## Black box diagram
