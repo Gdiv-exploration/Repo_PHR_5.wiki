@@ -6,7 +6,7 @@
 |Relay|2|280|
 |Wire(2m)|1|50|
 |Female to Female wire|5|15|
-|Battery wire|1|20|
+|Battery to arduino connector|1|20|
 |IR sensor|2|140|
 |Bread board|1|70|
 |Acrolyic sheet|1|50|
@@ -17,4 +17,5 @@
 |Wheel|4|120|
 |Bluetooth|1|350|
 |Relay|5|700|
-|Total||4535|
+|Battery connector|2|10|
+|Total||4545|
