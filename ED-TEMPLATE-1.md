@@ -90,28 +90,28 @@ Design a machine for a medical user which should be safe and highly efficient  f
 
 ## 1.3 Identify constraints
 
-1.Machine should cost between 20000 to 25000
+1.Machine should cost between 2000 to 5000
 
-2.Weight of the machine should not exceed more then 15 kg
+2.Weight of the machine should not exceed more then 5 kg
 
-3.Machine size should be 5×3
 
 
 ### Problem definition version1.2
 
-Design a machine for a medical user which should be safe such that its cost lies between Rs.20000 – Rs.25000 & it’s weight should not exceed 15 kg and should fit in 5×3 sq. ft
+Design a machine for a medical user which should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg
 |---|
 
 
 ## 1.3 Establish functions 
 
-1.identify the batch no. of medicines
+1.Fetch the medicines
 
-2.fetch the medicines
+2.machines should be controlled by an mobile app 
 
 
 
  ### Problem definition version1.3
 
-Design a machine for a medical user  having a good sensing technology  such that it is able to identify the batch no. of the medicines, fetch the medicines, separate the different medicines and Display the bill and cost.
+Design a device for a medical user such that it should be safe and highly efficient  for the user and it should be affordable to  all medical shops and user friendly,should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg and which should fetch the medicines from the rack to the billing section and should be controllable by an mobile app.
+
 |---|
