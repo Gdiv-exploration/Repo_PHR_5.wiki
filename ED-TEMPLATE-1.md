@@ -20,14 +20,14 @@ Gurudatt Pharmaceutical Company
 |sl.NO|Questions such as|This question helps the designer to|
 |---|---|---|
 |1.|Do you need electrical/ fuel based machine ?||
-|2.| Do you want the machine to update the available medicines ?|Establish client's observes|
+|2.| Do you want the device to update the available medicines ?|Establish client's observes|
 |3.|How much can it cost?||
-|4.|  Till what time the machine should work ?||
-|5.| What space you want to provide for the machine?|Identify constraints|
-|6. | What should be the maximum weight of your machine?||
-|7.|  Do You Want The  machine to sense the price tag given on  medicine	?||
-|8.|  How machine will serve the medicines ?|Establish functions|
-|9. | Do you want the machine to identify the expiry date of the medicines||
+|4.|  Till what time the device should work ?||
+|5.| What space you want to provide for the device?|Identify constraints|
+|6. | What should be the maximum weight of your device?||
+|7.|  Do You Want The  device to sense the price tag given on  medicine	?||
+|8.|  How device will serve the medicines ?|Establish functions|
+|9. | Do you want the device to identify the expiry date of the medicines||
 
 
 
@@ -36,7 +36,7 @@ Gurudatt Pharmaceutical Company
 
 |sl.NO|Observation and from Lit.Survey|Requirements|
 |---|---|---|
-|1. |Based on the weight of the machine so that people can use it|Weight of the device shouldn't exceed 5 kg|
+|1. |Based on the weight of the device so that people can use it|Weight of the device shouldn't exceed 5 kg|
 |2.|Device should be affordable |Cost should lie within the range of   Rs.2000/- to Rs.5000/-|
 |3.|Device should be movable|Device should fetch the medicines from the rack to the billing section|
 |4.|Device should be controllable|Device should be a remote controlled device|
@@ -48,10 +48,10 @@ Step 1: Prepare a list of design objectives
 
 |Sl.No|	Objectives|
 |---|---|
-|01|	Machine should be carriable|
-|02|	Machine should be highly efficient|
-|03|	Machine should be safe affordable|
-|04|	Machine should be userfriendly|
+|01|	Device should be carriable|
+|02|	Device should be highly efficient|
+|03|	Device should be safe affordable|
+|04|	Device should be userfriendly|
 
 
 
@@ -85,20 +85,20 @@ I1.Safety
 
 ### Problem definition version1.1
  
-Design a machine for a medical user which should be safe and highly efficient  for the user and it should be affordable to  all medical shops and user friendly                                                   
+Design a device for a medical user which should be safe and highly efficient  for the user and it should be affordable to  all medical shops and user friendly                                                   
 |---|
 
 ## 1.3 Identify constraints
 
-1.Machine should cost between 2000 to 5000
+1.Device should cost between Rs.2000 to Rs.5000
 
-2.Weight of the machine should not exceed more then 5 kg
+2.Weight of the Device should not exceed more then 5 kg
 
 
 
 ### Problem definition version1.2
 
-Design a machine for a medical user which should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg
+Design a Device for a medical user which should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg
 |---|
 
 
@@ -106,7 +106,7 @@ Design a machine for a medical user which should be safe such that its cost lies
 
 1.Fetch the medicines
 
-2.machines should be controlled by an mobile app 
+2.Device should be controlled by an mobile app 
 
 
 
