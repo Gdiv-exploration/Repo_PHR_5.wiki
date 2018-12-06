@@ -114,4 +114,4 @@ Design a Device for a medical user which should be safe such that its cost lies 
 
 Design a device for a medical user such that it should be safe and highly efficient  for the user and it should be affordable to  all medical shops and user friendly,should be safe such that its cost lies between Rs.2000 – Rs.5000 & it’s weight should not exceed 5 kg and which should fetch the medicines from the rack to the billing section and should be controllable by an mobile app.
 
-|---|
+
