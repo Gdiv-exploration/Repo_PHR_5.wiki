@@ -4,11 +4,17 @@
 |Arduino cable|1|50|
 |Servo motor|4|600|
 |Relay|2|280|
-|Wire|1|40|
+|Wire(2m)|1|50|
 |Female to Female wire|5|15|
 |Battery wire|1|20|
 |IR sensor|2|140|
 |Bread board|1|70|
 |Acrolyic sheet|1|50|
-|Male to female wire|5|15|
-|Total||2230|
+|Male to female wire|30|90|
+|DC Motor(3.5 rpm)|3|750|
+|DC Motor(60 rpm)|2|240|
+|9V Battery|3|60|
+|Wheel|4|120|
+|Bluetooth|1|350|
+|Relay|5|700|
+|Total||4535|
