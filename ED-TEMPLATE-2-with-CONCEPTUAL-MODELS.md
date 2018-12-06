@@ -17,9 +17,9 @@ Design a device for a medical user such that it should be safe and highly effici
 
 |Input|Output|
 |-----|------|
-|1.Battery|1.Moves on its own|
-|2.Batch Code|2.Display bill|
-
+|1.Battery|1.Wheels rotate|
+|2.App Code|2.Movement of device|
+|3.Medicine|3.Device fetches the medicine|
 
 ## Black box diagram
 
