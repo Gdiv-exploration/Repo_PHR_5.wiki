@@ -1,9 +1,9 @@
 ## 1. Designers:  
 
-Praveen Sanal,
+Sakshi S Shanbhag,
 
-                
-Sakshi Shanbhag,
+
+Praveen Sanal,
 
                
  Vinod Patil,
